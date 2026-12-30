@@ -30,7 +30,7 @@
              linear-gradient(180deg,rgba(7,12,13,.86) 0%,rgba(7,12,13,0) 30%,rgba(7,12,13,0) 62%,var(--ink) 100%)}
 .eh-copy{position:relative;z-index:6;width:100%;max-width:760px;padding:0 var(--pad);text-align:center}
 .eh-copy::before{content:"";position:absolute;inset:-9% -8%;z-index:-1;pointer-events:none;
-  background:radial-gradient(64% 62% at 50% 48%,rgba(7,12,13,.92) 0%,rgba(7,12,13,.78) 42%,rgba(7,12,13,.34) 74%,rgba(7,12,13,0) 100%);
+  background:radial-gradient(64% 62% at 50% 48%,rgba(7,12,13,.94) 0%,rgba(7,12,13,.8) 42%,rgba(7,12,13,.34) 74%,rgba(7,12,13,0) 100%);
   filter:blur(8px)}
 .eh-title{font-family:var(--serif);font-weight:300;font-size:clamp(42px,7.2vw,104px);line-height:.94;
   letter-spacing:-.03em;margin:0 0 8px;color:var(--cream)}
@@ -316,7 +316,7 @@ document.addEventListener('DOMContentLoaded',function(){
     var w=window.innerWidth;
     var pw = w<760 ? Math.min(w*0.42,178) : Math.min(w*0.22,400);
     var ph = pw*4/3;
-    var off = w*0.31;
+    var off = w<760 ? w*0.38 : w*0.34;
     planes.forEach(function(pl,i){
       var left=i%2===0;
       pl.style.width=pw+'px'; pl.style.height=ph+'px';
