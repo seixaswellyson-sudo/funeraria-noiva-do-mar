@@ -340,5 +340,15 @@ document.addEventListener('DOMContentLoaded',function(){
   var rt; window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(layout,150);});
 });
 </script>
+<style id="wbadge-style">
+.wbadge{position:fixed;left:14px;bottom:14px;z-index:44;display:inline-flex;align-items:center;
+  font:600 10.88px/1 ui-sans-serif,system-ui,-apple-system,sans-serif;letter-spacing:.04em;
+  color:#f3eee4;background:rgba(10,12,14,.86);border:1px solid rgba(243,238,228,.16);
+  padding:9px 14px;border-radius:999px;pointer-events:none;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  transition:opacity .35s ease}
+body.menu-open .wbadge{opacity:0}
+@media(max-width:520px){.wbadge{left:10px;bottom:10px;font-size:10px;padding:8px 12px}}
+</style>
+<div class="wbadge" role="note">Concept Preview — Designed by Wellyson</div>
 </body>
 </html>
